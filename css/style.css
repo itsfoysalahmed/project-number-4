@@ -1,0 +1,76 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+
+    padding: 10px 60px;
+    /* text-align: end; */
+    align-items: center;
+    background-image: url(../img/nature.jpg);
+     background-color: rgba(26, 2, 2, 0.799);
+     background-blend-mode: multiply;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+
+}
+.nabvar {
+     display: flex;
+    justify-content: space-between;
+
+}
+.logo a {
+    text-decoration: none;
+    color: white;
+
+}
+.logo{}
+nav {}
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+nav ul li{}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+/* -- ====  NavBar section End --=== */
+
+
+/* Banner section */
+
+.banner{
+    text-align: center;
+    color: white;
+    padding: 100px 0px;
+}
+.banner h3{
+    font-size: 36px;
+    font-style: italic;
+}
+.banner span{
+    
+background-color: red;
+    
+height: 5px;
+}
+.banner h1{
+    font-size: 60px;
+}
+.banner button{
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: red;
+    border: 2px solid red;
+    color: white;
+    border-radius: 30px;
+}
+
+
